@@ -22,8 +22,9 @@ const commands = {
 
   whoami              — who is Vyron?
   cat about.txt       — the full story
-  ls projects/        — what I've built
-  ls skills/          — the full tech stack
+  ls projects         — what I've built
+  ls skills           — the full tech stack
+  ls credentials      — certificates I've acquired 
   focus               — what I'm working on
   status              — availability
   contact             — get in touch
@@ -34,7 +35,7 @@ const commands = {
 
     'cat about.txt': `I build with HTML, CSS, JavaScript and React. Clean interfaces, purposeful code. Alongside development I am self-studying cybersecurity because I want to understand systems well enough to both build and break them. I hold myself to a high standard regardless of the project size or who it is for. Open for freelance 24/7.`,
 
-    'ls projects/': `Open the projects section to see these in real time:
+    'ls projects': `Open the projects section to see these in real time:
 
   ashbourne-school    — live
   mjamaa-bank         — live
@@ -43,13 +44,20 @@ const commands = {
   codepanda           — live
   seed-initiative     — live`,
 
-    'ls skills/': `Each skill is proven by real projects:
+    'ls skills': `Each skill is proven by real projects:
 
   • HTML              • Git
   • CSS               • GitHub
   • JavaScript	      • Vercel
   • React
   • Cybersecurity (learning)`,
+
+    'ls credentials': `These are the certificates I own:
+  
+  • Responsive Web Design Certificate (June 26, 2026)
+  • JavaScript Certification (November 29, 2026)
+  
+  * Scroll to the Credentials section to see them in real time.`,
 
     focus: `Currently focused on two things:
 
@@ -342,8 +350,8 @@ openCertificate.forEach((btn) => {
     const dialog = btn.closest('.show-certificate');
     const urls = {
       '1': "https://www.freecodecamp.org/certification/vyron-evra2007/responsive-web-design-v9",
-      '2': "#",
-      '3': "#"
+      '2': "https://www.freecodecamp.org/certification/vyron-evra2007/javascript-v9",
+      '3': "/"
     };
     window.open(urls[dialog.id], '_blank');
   })

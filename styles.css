@@ -1211,6 +1211,9 @@ footer {
     transition: border 0.5s;
     outline: none;
     cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
 }
 
 .certificate:hover {
@@ -1227,6 +1230,7 @@ footer {
     font-size: 1.2rem;
     color: #f0f0f0;
     font-family: 'Poppins', 'Inter';
+    margin-bottom: 10px;
 }
 
 .certificate .issuer {
@@ -1863,7 +1867,6 @@ input:-webkit-autofill:focus {
     }
 }
 
-#js-cancel,
 #cybersecurity-cancel {
     cursor: not-allowed;
     background-color: rgba(200, 145, 122, 0.5);
